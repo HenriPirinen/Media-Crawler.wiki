@@ -1,1 +1,1 @@
-todo
+![Simple Algorithm](https://raw.githubusercontent.com/HenriPirinen/Media-Crawler/master/Images/CrawlerSimple.png)
